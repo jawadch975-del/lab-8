@@ -1,0 +1,18 @@
+
+# DevSecOps Sprint Backlog: Secure Patient Tracker
+
+## Sprint Item 1: Secure Vital Upload Input Validation
+
+**User Story:** As a clinical data provider, I want the tracker to reject non-numeric vital parameters so that malicious script characters cannot alter application memory states.
+
+**Security Activity:** Implementation of structural regular expression whitelists at the entry tier.
+
+**Acceptance Criteria:** Given raw input is sent to the system, when it contains characters outside the standard number format, then the system triggers a security warning and drops the request.
+
+## Sprint Item 2: Cryptographic Log Isolation & Tamper Prevention
+
+**User Story:** As a compliance officer, I want tracking adjustments logged securely so that history entries are immutable.
+
+**Security Activity:** Isolation of the logger module from untrusted public runtime text.
+
+**Acceptance Criteria:** Verification tests confirm that malicious user inputs are isolated and cannot modify structural trace arrays.
